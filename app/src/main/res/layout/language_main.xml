@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background__2_">
+
+    <ImageView
+        android:id="@+id/returnLanguage"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="30dp"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/returnbutton" />
+
+    <LinearLayout
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="75dp"
+        android:layout_marginTop="175dp"
+        android:layout_marginEnd="75dp"
+        android:background="@null"
+        android:orientation="vertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Top Card -->
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/top_card"
+            android:gravity="center"
+            android:text="Language"
+            android:textColor="#3A5FB7"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <!-- Bottom List -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="@drawable/bottom_card">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/portuguese"
+                    android:layout_width="250dp"
+                    android:layout_height="50dp"
+                    android:text="Portuguese"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:textColor="@drawable/text_selector"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/english"
+                    android:layout_width="250dp"
+                    android:layout_height="50dp"
+                    android:text="English"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:textColor="@drawable/text_selector"
+                    android:textSize="22sp" />
+
+                <TextView
+                    android:id="@+id/spanish"
+                    android:layout_width="250dp"
+                    android:layout_height="50dp"
+                    android:text="Spanish"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:focusableInTouchMode="true"
+                    android:textColor="@drawable/text_selector"
+                    android:textSize="22sp" />
+
+
+            </LinearLayout>
+
+        </ScrollView>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

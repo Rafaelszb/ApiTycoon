@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Quando está selecionado -->
+    <item android:state_selected="true" android:color="#FFFFFF"/>
+
+    <!-- Quando NÃO está selecionado -->
+    <item android:color="#3A5FB7"/>
+</selector>

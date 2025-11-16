@@ -1,0 +1,158 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background__2_">
+
+    <!-- Ícones do menu -->
+
+
+    <ImageView
+        android:id="@+id/hardware_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="125dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/playbutton__2_" />
+
+    <ImageView
+        android:id="@+id/software_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="30dp"
+        app:layout_constraintTop_toBottomOf="@id/hardware_icon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/playbutton__4_" />
+
+    <ImageView
+        android:id="@+id/marketing_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="30dp"
+        app:layout_constraintTop_toBottomOf="@id/software_icon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/playbutton__3_" />
+
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="30dp"
+        app:layout_constraintTop_toBottomOf="@id/marketing_icon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:srcCompat="@drawable/configbutton" />
+
+    <View
+        android:id="@+id/dimView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:visibility="gone"
+        android:clickable="true" />
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="30dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:srcCompat="@drawable/playbutton__1_" />
+
+    <!--jenela hardware -->
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/hardwareContainer"
+        android:layout_width="350dp"
+        android:layout_height="480dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/closeHardware"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/returnbutton"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="0dp" />
+
+        <RelativeLayout
+            android:id="@+id/hardwareWindow"
+            android:layout_width="match_parent"
+            android:layout_height="450dp"
+            android:background="@drawable/hardware_window__1_"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--jenela software -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/softwareContainer"
+        android:layout_width="350dp"
+        android:layout_height="480dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/closeSoftware"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/returnbutton"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="0dp" />
+
+        <RelativeLayout
+            android:id="@+id/softwareWindow"
+            android:layout_width="match_parent"
+            android:layout_height="450dp"
+            android:background="@drawable/hardware_window__2_"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--janela marketing -->
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/marketingContainer"
+        android:layout_width="350dp"
+        android:layout_height="480dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/closeMarketing"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/returnbutton"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="0dp" />
+
+        <RelativeLayout
+            android:id="@+id/marketingWindow"
+            android:layout_width="match_parent"
+            android:layout_height="450dp"
+            android:background="@drawable/hardware_window__3_"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
